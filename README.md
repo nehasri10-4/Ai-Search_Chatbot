@@ -103,10 +103,7 @@ The chatbot will open in your browser.
 
 ## 👩‍💻 Author
 
-**Nehasri**
+Nehasri
 
-GitHub: [nehasri10-4](https://github.com/nehasri10-4)
+GitHub: https://github.com/nehasri10-4
 
----
-
-*Built as a hands-on project to explore AI agents, web search integration, and chatbot development.*
